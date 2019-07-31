@@ -1,5 +1,7 @@
 Welcome to the FiveM-Cars wiki!
 
+***
+
 # Installation
 1. Download .zip from **Code** page.
 2. Extract it in a new folder on your desktop or anywhere you like.
