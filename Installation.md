@@ -27,11 +27,12 @@
 # Customize your server.cfg *(Optional but Highly Recommended)*
 1. Before you start adding your start lines for the TnTPack, you are adviced to add a comment in your server.cfg
 * Example: > This example is on a very default server.cfg
-`# Only change the IP if you're using a server with multiple network interfaces, otherwise change the port only.
+```
+# Only change the IP if you're using a server with multiple network interfaces, otherwise change the port only.
 endpoint_add_tcp "0.0.0.0:30120"
 endpoint_add_udp "0.0.0.0:30120"
 
-# These resources will start by default.
+These resources will start by default.
 ensure mapmanager
 ensure chat
 ensure spawnmanager
@@ -101,7 +102,8 @@ sv_endpointprivacy true
 sv_maxclients 32
 
 # License key for your server (https://keymaster.fivem.net)
-sv_licenseKey changeme`
+sv_licenseKey changeme
+```
 ***
 # To-Do / Future Planning
 1. Try to seperate the downloads to different branches to make it easier to download and import cars with smaller project size.
