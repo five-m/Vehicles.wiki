@@ -24,7 +24,7 @@
 * Change the folder name as the read-me say then add the start line for the vehicle in your server.cfg.
 * Note: All folders names are changed to the same in-game vehicle spawn name, so it's easier for you to recognise the vehicle. Better to not change and work as the read-me say always.
 ***
-# Customize your server.cfg *(Optional but Highly Recommended)*
+# Customize your server.cfg # *(Optional but Highly Recommended)*
 1. Before you start adding your start lines for the TnTPack, you are adviced to add a comment in your server.cfg
 * Example: > This example is on a very default server.cfg
 ```
